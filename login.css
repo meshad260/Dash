@@ -1,0 +1,92 @@
+*{
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    margin:0;
+}
+
+.background{
+    height:100vh;
+    background:linear-gradient(135deg,#0f4c75,#3282b8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    width:380px;
+    background:white;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.logo-section img{
+    width:70px;
+    margin-bottom:20px;
+}
+
+.input-group{
+    display:flex;
+    align-items:center;
+    border:2px solid #3282b8;
+    border-radius:25px;
+    padding:8px 12px;
+    margin:15px 0;
+}
+
+.icon{
+    margin-right:10px;
+    color:#3282b8;
+}
+
+.input-group input{
+    border:none;
+    outline:none;
+    width:100%;
+}
+
+.options{
+    display:flex;
+    justify-content:space-between;
+    font-size:12px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#3282b8;
+}
+
+.login-btn{
+    width:100%;
+    padding:10px;
+    background:#3282b8;
+    border:none;
+    color:white;
+    border-radius:25px;
+    font-size:16px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background:#0f4c75;
+}
+
+.register{
+    margin-top:15px;
+    font-size:13px;
+}
+
+.register a{
+    color:#3282b8;
+    text-decoration:none;
+}
+
+.msg{
+    margin-top:10px;
+    color:red;
+}

@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+}
+
+/* Main container */
+.register-container{
+    width:900px;
+    height:550px;
+    display:flex;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 20px 60px rgba(0,0,0,0.2);
+}
+
+/* Left side */
+.left-side{
+    flex:1;
+    background:linear-gradient(135deg,#1e40af,#2563eb);
+    color:#fff;
+    padding:60px 40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left-side h1{
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.left-side p{
+    line-height:1.6;
+    opacity:0.9;
+}
+
+/* Right side */
+.right-side{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.form-box{
+    width:80%;
+}
+
+.form-box h2{
+    margin-bottom:25px;
+    font-size:28px;
+}
+
+/* Input group */
+.input-group{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-group i{
+    position:absolute;
+    top:50%;
+    left:15px;
+    transform:translateY(-50%);
+    color:#888;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px 12px 12px 40px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    outline:none;
+    transition:0.3s;
+}
+
+.input-group input:focus{
+    border-color:#2563eb;
+}
+
+/* Button */
+.btn{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#1e40af;
+}
+
+/* Login link */
+.login-link{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.login-link a{
+    color:#2563eb;
+    text-decoration:none;
+}
